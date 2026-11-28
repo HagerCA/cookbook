@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<title>Gourmet Popcorn · The Hager Cookbook</title>
+<meta name="description" content="Cacio e pepe popcorn, step by step, for 4 to 10 people.">
+<style>
+@font-face{font-family:'Space Grotesk';src:url('./fonts/SpaceGrotesk-a57c9413.woff2') format('woff2');font-weight:300 700;font-style:normal;font-display:swap;}
+@font-face{font-family:'DM Sans';src:url('./fonts/DMSans-f6298972.woff2') format('woff2');font-weight:100 1000;font-style:normal;font-display:swap;}
+@font-face{font-family:'Instrument Serif';src:url('./fonts/InstrumentSerif-99cc6edf.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap;}
+@font-face{font-family:'Instrument Serif';src:url('./fonts/InstrumentSerif-fa1a1a83.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap;}
+:root{
+  --bg:#15100E; --panel:#1F1815; --panel2:#2A201B;
+  --ink:#F3EADB; --soft:rgba(243,234,219,.72); --faint:rgba(243,234,219,.45);
+  --butter:#E9B949; --parm:#F4E3B5; --pepper:#9C8F86; --rule:rgba(243,234,219,.12);
+  --display:'Instrument Serif',Georgia,serif;
+  --head:'Space Grotesk',"Helvetica Neue",Arial,sans-serif;
+  --body:'DM Sans',-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.72;
+  background:radial-gradient(ellipse 80% 50% at 50% -10%,rgba(233,185,73,.14),transparent 70%),var(--bg);}
+.wrap{max-width:760px;margin:0 auto;padding:56px 24px 96px}
+.crumb{font-family:var(--head);font-size:12px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--butter);text-decoration:none}
+.crumb:hover{text-decoration:underline}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(3rem,10vw,5.2rem);line-height:1;margin:18px 0 6px}
+h1 em{color:var(--butter)}
+.dek{font-size:1.1rem;color:var(--soft);max-width:34em;margin:0 0 26px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 34px;padding:0;list-style:none}
+.facts li{font-family:var(--head);font-size:13px;letter-spacing:.08em;background:var(--panel);border:1px solid var(--rule);border-radius:999px;padding:6px 14px;color:var(--soft)}
+.facts b{color:var(--ink);font-weight:600}
+
+/* serving dial */
+.dial{position:sticky;top:0;z-index:5;background:rgba(21,16,14,.94);backdrop-filter:blur(8px);
+  border:1px solid var(--rule);border-radius:16px;padding:16px 20px;margin:0 0 40px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.dial .lab{font-family:var(--head);font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--faint)}
+.dial .n{font-family:var(--display);font-size:2.6rem;line-height:1;color:var(--butter);min-width:1.4em;text-align:center}
+.dial button{font:600 22px/1 var(--head);width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--panel2);color:var(--ink);cursor:pointer}
+.dial button:hover{border-color:var(--butter)}
+.dial button:disabled{opacity:.3;cursor:default}
+.dial input[type=range]{flex:1;min-width:140px;accent-color:var(--butter)}
+.dial .batch{width:100%;font-size:.95rem;color:var(--soft);margin:0}
+.dial .batch b{color:var(--parm)}
+
+h2{font-family:var(--head);font-size:13px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--butter);margin:48px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--rule)}
+.gear{margin:0;padding-left:1.1em;color:var(--soft)}
+.gear li{margin:4px 0}
+
+table.ing{width:100%;border-collapse:collapse}
+table.ing td{padding:12px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+table.ing td.q{width:42%;font-family:var(--head);font-weight:600;color:var(--parm);padding-right:16px}
+table.ing td.q small{display:block;font-family:var(--body);font-weight:400;font-size:.8rem;color:var(--faint)}
+table.ing td.w small{display:block;font-size:.88rem;color:var(--faint)}
+
+ol.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.steps>li{counter-increment:s;position:relative;background:var(--panel);border:1px solid var(--rule);border-radius:16px;padding:24px 24px 22px 84px;margin:0 0 18px}
+ol.steps>li::before{content:counter(s);position:absolute;left:24px;top:18px;font-family:var(--display);font-size:2.8rem;line-height:1;color:var(--butter)}
+ol.steps h3{font-family:var(--head);font-size:1.25rem;font-weight:600;margin:0 0 8px;line-height:1.3}
+ol.steps p{margin:0 0 10px}
+ol.steps p:last-child{margin-bottom:0}
+.uses{margin:12px 0 4px;padding:12px 16px;background:var(--panel2);border-radius:10px;list-style:none}
+.uses li{margin:2px 0}
+.uses b{color:var(--parm);font-family:var(--head);font-weight:600}
+.cue{color:var(--soft);font-size:.95rem}
+.cue::before{content:'Listen for: ';font-family:var(--head);font-weight:600;color:var(--butter);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+.hide{display:none}
+
+.tips{margin:0;padding:0;list-style:none}
+.tips li{padding:14px 0;border-bottom:1px solid var(--rule)}
+.tips b{color:var(--parm)}
+.credit{margin-top:56px;padding-top:20px;border-top:1px solid var(--rule);font-size:.92rem;color:var(--faint)}
+.credit a{color:var(--soft)}
+@media (max-width:560px){
+  body{font-size:18px}
+  ol.steps>li{padding:64px 20px 20px}
+  ol.steps>li::before{left:20px;top:14px}
+  table.ing td.q{width:46%}
+}
+@media print{
+  body{background:#fff;color:#111}
+  .dial{position:static;background:#fff}
+  ol.steps>li,.uses{background:#fff}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="crumb" href="../">The Hager Cookbook</a>
+  <h1>Gourmet <em>Popcorn</em></h1>
+  <p class="dek">Cacio e pepe popcorn: popped in avocado oil, then tossed in layers with good olive oil, cracked black pepper, salt and a frankly irresponsible amount of Parmesan.</p>
+  <ul class="facts">
+    <li><b>15 to 25 min</b> total</li>
+    <li><b>1 pot</b>, a big bowl</li>
+    <li>about <b>4 cups</b> popped per person</li>
+  </ul>
+
+  <section class="dial" aria-label="Servings">
+    <span class="lab">Serves</span>
+    <button type="button" id="minus" aria-label="Fewer servings">&minus;</button>
+    <span class="n" id="n">4</span>
+    <button type="button" id="plus" aria-label="More servings">+</button>
+    <input type="range" id="range" min="4" max="10" step="1" value="4" aria-label="Servings, 4 to 10">
+    <p class="batch" id="batchline"></p>
+  </section>
+
+  <h2>Gear</h2>
+  <ul class="gear">
+    <li>A large heavy pot with a lid, 5 to 6 quarts (a Dutch oven is perfect)</li>
+    <li>The biggest bowl you own, plus a second one if you are making more than one batch</li>
+    <li>A Microplane or the finest side of a box grater</li>
+    <li>A pepper mill</li>
+  </ul>
+
+  <h2>Ingredients</h2>
+  <table class="ing">
+    <tr><td class="q" data-amt="oil"></td><td class="w">Avocado oil<small>for popping; it handles the heat</small></td></tr>
+    <tr><td class="q" data-amt="kern"></td><td class="w">Popcorn kernels</td></tr>
+    <tr><td class="q" data-amt="olive"></td><td class="w">Extra virgin olive oil<small>for drizzling, the good bottle</small></td></tr>
+    <tr><td class="q" data-amt="salt"></td><td class="w">Fine sea salt<small>fine, not flaky, so it sticks</small></td></tr>
+    <tr><td class="q" data-amt="pep"></td><td class="w">Freshly cracked black pepper<small>plus more to finish</small></td></tr>
+    <tr><td class="q" data-amt="parm"></td><td class="w">Parmigiano-Reggiano, from the wedge<small>finely grated; about three quarters for tossing, the rest for the top</small></td></tr>
+  </table>
+
+  <h2>Step by step</h2>
+  <ol class="steps">
+    <li>
+      <h3>Grate, crack, set up</h3>
+      <p>Do all of this before the pot goes on, because once the popping starts it moves fast. Grate the Parmesan on the Microplane into a fluffy pile. Crack the pepper into a small dish. Set the big bowl next to the stove with the olive oil and salt.</p>
+      <ul class="uses">
+        <li><b data-amt="parm"></b> Parmesan, grated</li>
+        <li><b data-amt="pep"></b> black pepper, cracked</li>
+      </ul>
+    </li>
+    <li>
+      <h3>Oil and kernels in a cold pot</h3>
+      <p>Add the avocado oil and the kernels to the pot while it is still cold. Stir so every kernel is coated, then put the lid on.</p>
+      <ul class="uses">
+        <li><b data-amt="oilB"></b> avocado oil</li>
+        <li><b data-amt="kernB"></b> kernels</li>
+      </ul>
+      <p class="cue batchonly">That is one batch. You will repeat this for each batch.</p>
+    </li>
+    <li>
+      <h3>Pop over medium heat</h3>
+      <p>Turn the burner to medium. In 2 to 3 minutes the first pops come, then a rush. Give the pot a shake every 20 seconds or so, and crack the lid a sliver so steam escapes; steam is what makes popcorn chewy.</p>
+      <p class="cue">The moment the pops slow to two or three seconds apart, turn off the heat. Wait for silence before lifting the lid.</p>
+    </li>
+    <li>
+      <h3>Season in layers</h3>
+      <p>This is the whole trick: seasoning everything at the end leaves the bottom of the bowl bare. Pour about half of the batch into the bowl. Drizzle with olive oil, sprinkle on salt, pepper and Parmesan, and toss. Add the rest of the batch and do it again.</p>
+      <ul class="uses">
+        <li><b data-amt="oliveB"></b> olive oil</li>
+        <li><b data-amt="saltB"></b> salt</li>
+        <li><b data-amt="pepB"></b> pepper</li>
+        <li><b data-amt="parmB"></b> Parmesan</li>
+      </ul>
+      <p class="cue">Each of those is the total for this batch, split across the two layers.</p>
+    </li>
+    <li class="batchonly">
+      <h3>Repeat for the next batch</h3>
+      <p>Wipe any stray hulls out of the pot and go back to step 2. The pot is already hot, so the next batch pops faster; watch it. Season each batch in its own bowl, or pile it onto the first and keep layering.</p>
+      <p class="cue" id="batchcount"></p>
+    </li>
+    <li>
+      <h3>Finish and serve</h3>
+      <p>Shower the reserved Parmesan over the top and crack on more pepper. Serve right away, while the cheese is still clinging to the warm popcorn.</p>
+      <ul class="uses">
+        <li><b data-amt="parmTop"></b> Parmesan, for the top</li>
+        <li>More pepper, to taste</li>
+      </ul>
+    </li>
+  </ol>
+
+  <h2>Making it gourmet</h2>
+  <ul class="tips">
+    <li><b>Wedge, not the green can.</b> Pre-grated Parmesan is coated so it will not clump, which also means it will not cling. Grate it yourself.</li>
+    <li><b>The real cacio e pepe move.</b> Swap half the Parmesan for Pecorino Romano. Sharper, saltier, and the dish's actual namesake cheese. Ease off the salt if you do.</li>
+    <li><b>Bloom the pepper.</b> Warm the olive oil with the cracked pepper in a small pan for about a minute, until it smells toasty, then drizzle that. Same ingredients, a lot more pepper flavor.</li>
+    <li><b>Salt goes on the oil.</b> Salt only sticks where the olive oil landed, which is the second reason the layers matter.</li>
+  </ul>
+
+  <p class="credit">Based on the cacio e pepe popcorn reel by <a href="https://www.instagram.com/reel/DfTOZW0sVRv/">Mandy Barker (@mandynicolebarker)</a>. Her version: 3 tbsp avocado oil and 1/3 cup kernels in a medium pot, about 8 cups popped, with the olive oil, salt, pepper and &ldquo;a lot of parm cheese lol&rdquo; to taste. Scaled here for 4 to 10 people, with the to-taste amounts given as starting points and big pots split into batches. In The Hager Cookbook.</p>
+</main>
+
+<script>
+// Base: 2 tbsp kernels per person. One batch tops out at 1/2 cup (8 tbsp) kernels in a 5 to 6 quart pot.
+// Avocado oil follows the creator's generous ratio, rounded: 1.5 tsp per tbsp of kernels.
+// Everything is held in teaspoons (1 tbsp = 3 tsp, 1 cup = 48 tsp) and formatted at the end.
+const PER = {kern:6, olive:1.5, salt:0.25, pep:0.25, parmOz:0.5};
+const MAXK = 24; // 1/2 cup in tsp
+
+function frac(x, step){ // round to nearest step, render as whole + fraction
+  const r = Math.round(x/step)*step;
+  const w = Math.floor(r + 1e-9), f = r - w;
+  const map = {0:'',0.125:'1/8',0.25:'1/4',0.333:'1/3',0.375:'3/8',0.5:'1/2',0.625:'5/8',0.667:'2/3',0.75:'3/4',0.875:'7/8'};
+  const key = Object.keys(map).find(k => Math.abs(k - f) < 0.02);
+  const fs = key !== undefined ? map[key] : f.toFixed(2);
+  return (w ? w + (fs ? ' ' : '') : '') + fs || '0';
+}
+function vol(tsp){ // tsp -> "1/2 cup + 2 tbsp" style
+  const t = Math.round(tsp/3);
+  if (tsp >= 12 && (t % 4 === 0 || t >= 8)){ // whole quarter cups, or half a cup and up
+    const qc = Math.floor(t/4), rem = t - qc*4;
+    const cup = frac(qc/4, 0.25) + (qc > 4 ? ' cups' : ' cup');
+    return rem ? cup + ' + ' + rem + ' tbsp' : cup;
+  }
+  if (tsp >= 12) return t + ' tbsp';
+  if (tsp >= 3){
+    const tbsp = Math.floor(tsp/3 + 1e-9), rem = Math.round((tsp - tbsp*3)/0.5)*0.5;
+    return rem >= 0.5 ? tbsp + ' tbsp + ' + frac(rem, 0.5) + ' tsp' : tbsp + ' tbsp';
+  }
+  return frac(tsp, 0.25) + ' tsp';
+}
+const ml = tsp => Math.round(tsp*4.93) + ' ml';
+const kernG = tsp => Math.round(tsp/3*13) + ' g';
+const oz = o => (Math.round(o*4)/4).toString().replace('.25',' 1/4').replace('.5',' 1/2').replace('.75',' 3/4').replace(/^0 /,'') + ' oz';
+const g = o => Math.round(o*28.35/5)*5 + ' g';
+
+function render(n){
+  const kern = n*PER.kern, batches = Math.ceil(kern/MAXK), kB = kern/batches;
+  const oil = kern*0.5, olive = n*PER.olive, salt = n*PER.salt, pep = n*PER.pep;
+  const parm = n*PER.parmOz, toss = parm*0.75, top = parm - toss;
+  const A = {
+    kern: vol(kern) + `<small>${kernG(kern)}</small>`,
+    oil: vol(oil) + `<small>${ml(oil)}</small>`,
+    olive: vol(olive) + `<small>${ml(olive)}</small>`,
+    salt: vol(salt), pep: vol(pep),
+    parm: oz(parm) + `<small>${g(parm)}, about ${frac(parm, 0.5)} ${parm === 1 ? 'cup' : 'cups'} fluffy-grated</small>`,
+    kernB: vol(kB), oilB: vol(kB*0.5),
+    oliveB: vol(olive/batches), saltB: vol(salt/batches), pepB: vol(pep/batches),
+    parmB: oz(toss/batches) + ' (' + g(toss/batches) + ')',
+    parmTop: oz(top) + ' (' + g(top) + ')'
+  };
+  document.querySelectorAll('[data-amt]').forEach(el => {
+    const v = A[el.dataset.amt];
+    el.innerHTML = el.tagName === 'B' ? v.replace(/<small>.*<\/small>/,'') : v;
+  });
+  document.getElementById('n').textContent = n;
+  document.getElementById('range').value = n;
+  document.getElementById('minus').disabled = n <= 4;
+  document.getElementById('plus').disabled = n >= 10;
+  document.getElementById('batchline').innerHTML = batches === 1
+    ? 'One batch in a 5 to 6 quart pot.'
+    : `<b>${batches} batches</b> of ${kB % 3 ? 'about ' : ''}${vol(kB)} kernels each. A big pot only pops about half a cup at a time.`;
+  document.querySelectorAll('.batchonly').forEach(el => el.classList.toggle('hide', batches === 1));
+  document.getElementById('batchcount').textContent = `${batches} batches in all for ${n} people.`;
+  try { history.replaceState(null, '', '#serves-' + n); } catch(e){}
+}
+const start = parseInt((location.hash.match(/serves-(\d+)/)||[])[1], 10);
+let n = start >= 4 && start <= 10 ? start : 4;
+document.getElementById('minus').onclick = () => render(n = Math.max(4, n-1));
+document.getElementById('plus').onclick = () => render(n = Math.min(10, n+1));
+document.getElementById('range').oninput = e => render(n = +e.target.value);
+render(n);
+</script>
+</body>
+</html>
